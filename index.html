@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh, feel-good food made with love. Explore the Green Spoon menu and place an order.">
+  <title>Green Spoon | Fresh food, good mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Green Spoon home">
+        <span class="brand-mark" aria-hidden="true">✳</span> green<span>spoon</span>
+      </a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About us</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="cart-link" href="#menu" aria-label="Shopping cart, 0 items">
+        <span aria-hidden="true">🛍</span> Cart <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> GOOD FOOD, GOOD MOOD</p>
+          <h1>A little fresh.<br>A lot of <em>happy.</em></h1>
+          <p class="hero-description">Feel-good favourites, made fresh and served with a generous side of sunshine.</p>
+          <a class="button button-primary" href="#menu">Explore our menu <span aria-hidden="true">→</span></a>
+          <div class="hero-note"><span aria-hidden="true">✦</span> Fresh ingredients, always</div>
+        </div>
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="A colourful, fresh salad bowl">
+          <div class="hero-badge"><span>made with</span><strong>love ♡</strong></div>
+          <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="menu-section section-space" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A MENU TO MAKE YOU SMILE</p>
+            <h2>Fresh from <em>our kitchen</em></h2>
+          </div>
+          <p class="section-intro">Made from scratch, with the good stuff. Find your new favourite.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter menu by category">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All dishes</button>
+          <button class="filter-button" type="button" data-filter="veg" aria-pressed="false">Veg</button>
+          <button class="filter-button" type="button" data-filter="non-veg" aria-pressed="false">Non-veg</button>
+          <button class="filter-button" type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-category="veg">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Garden-fresh greens, tomatoes and avocado" loading="lazy">
+              <span class="category-tag">VEG</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Garden Glow Bowl</h3><span class="price">$12</span></div>
+              <p>Avocado, crunchy greens, sweet tomato and our lemon-herb dressing.</p>
+              <button class="add-button" type="button" data-item="Garden Glow Bowl">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="non-veg">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80" alt="Grilled chicken served with fresh greens" loading="lazy">
+              <span class="category-tag">NON-VEG</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Sunny Chicken Plate</h3><span class="price">$16</span></div>
+              <p>Juicy grilled chicken, herby rice and a bright, zingy slaw.</p>
+              <button class="add-button" type="button" data-item="Sunny Chicken Plate">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="veg">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Fresh pasta with tomatoes and herbs" loading="lazy">
+              <span class="category-tag">VEG</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Tomato Hug Pasta</h3><span class="price">$14</span></div>
+              <p>Twirlable pasta with slow-roasted tomatoes, basil and parmesan.</p>
+              <button class="add-button" type="button" data-item="Tomato Hug Pasta">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="non-veg">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="A juicy cheeseburger with lettuce and tomato" loading="lazy">
+              <span class="category-tag">NON-VEG</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Big Smile Burger</h3><span class="price">$15</span></div>
+              <p>Our house burger with melty cheese, crisp lettuce and golden fries.</p>
+              <button class="add-button" type="button" data-item="Big Smile Burger">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate cake with rich frosting" loading="lazy">
+              <span class="category-tag">DESSERT</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Choco Cloud Cake</h3><span class="price">$8</span></div>
+              <p>Soft, rich chocolate cake with a fluffy cloud of frosting.</p>
+              <button class="add-button" type="button" data-item="Choco Cloud Cake">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Creamy dessert topped with fresh berries" loading="lazy">
+              <span class="category-tag">DESSERT</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Berry Nice Parfait</h3><span class="price">$7</span></div>
+              <p>Layers of creamy yoghurt, crunchy granola and juicy berries.</p>
+              <button class="add-button" type="button" data-item="Berry Nice Parfait">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="veg">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=700&q=80" alt="Freshly made tacos with colourful toppings" loading="lazy">
+              <span class="category-tag">NEW · VEG</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Smoky Paneer Tacos</h3><span class="price">$13</span></div>
+              <p>Smoky spiced paneer, crunchy cabbage and cool lime crema.</p>
+              <button class="add-button" type="button" data-item="Smoky Paneer Tacos">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="A slice of creamy cheesecake with fruit" loading="lazy">
+              <span class="category-tag">NEW · DESSERT</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row"><h3>Mango Cheesecake</h3><span class="price">$9</span></div>
+              <p>Silky mango cheesecake on a buttery biscuit crumb.</p>
+              <button class="add-button" type="button" data-item="Mango Cheesecake">Add to cart <span aria-hidden="true">+</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="cart-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="about-section section-space" id="about">
+      <div class="container about-layout">
+        <div class="about-image-wrap">
+          <img src="https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=1000&q=85" alt="Friends sharing a meal around a table" loading="lazy">
+          <span class="about-sticker">good food<br>brings us<br>together ✳</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE ABOUT US</p>
+          <h2>Food tastes better<br>when it's made with <em>care.</em></h2>
+          <p>Green Spoon started with one simple idea: everyday food should feel a little special. We cook with fresh, local ingredients and a whole lot of heart.</p>
+          <p>Whether you're stopping by for lunch or sharing a table with friends, there's always a seat for you here.</p>
+          <a class="text-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-space" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+          <h2>Let's make<br>something <em>delicious.</em></h2>
+          <p>Have a question or ready to place an order? Send us a note and we'll be in touch.</p>
+          <div class="contact-detail"><span aria-hidden="true">✉</span> hello@greenspoon.example</div>
+          <div class="contact-detail"><span aria-hidden="true">⌖</span> 24 Garden Lane, Your Town</div>
+        </div>
+        <form class="order-form" id="order-form">
+          <h3>Drop us a line</h3>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="e.g. Jamie Green" required minlength="2">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">What's on your mind?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you're craving..." required minlength="5"></textarea>
+          <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">→</span></button>
+          <p class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> green<span>spoon</span></a>
+      <p>Fresh food, happy hearts. Made with love.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
